@@ -1,0 +1,785 @@
+[
+ {
+  "id": "nike-air-force-1-07",
+  "name": "Nike Air Force 1 '07",
+  "brand": "Nike",
+  "type": "Lifestyle",
+  "price": 10120,
+  "priceUSD": 115,
+  "image": "https://www.superkicks.in/cdn/shop/files/4_3c83d254-0730-4068-9a19-d8a19f1c891e.png?v=1779089649",
+  "colors": [
+   {
+    "name": "White",
+    "hex": "#f2f2ef",
+    "image": "https://www.superkicks.in/cdn/shop/files/4_3c83d254-0730-4068-9a19-d8a19f1c891e.png?v=1779089649"
+   }
+  ],
+  "gallery": [
+   "https://www.superkicks.in/cdn/shop/files/4_3c83d254-0730-4068-9a19-d8a19f1c891e.png?v=1779089649"
+  ],
+  "colorway": "White / White",
+  "styleCode": "CW2288-111",
+  "description": "Classic '80s basketball silhouette featuring smooth leather, Nike Air cushioning, and a rubber outsole with heritage pivot circles.",
+  "productUrl": "https://www.superkicks.in/products/nike-air-force-1-07-white-white-white?srsltid=AY6E960al5NZPXUvSjaKse6JFJ-pZo7NJGkFnFyGq-BGmOv4UXCBsQxg",
+  "referenceUrl": "https://www.nike.com/t/air-force-1-07-mens-shoes-DZejrQoC",
+  "specs": {
+   "Upper": "Smooth leather with perforated toe box",
+   "Category": "Lifestyle / Basketball"
+  }
+ },
+ {
+  "id": "nike-dunk-low-retro-panda",
+  "name": "Nike Dunk Low Retro (Panda)",
+  "brand": "Nike",
+  "type": "Lifestyle",
+  "price": 10120,
+  "priceUSD": 115,
+  "image": "https://i.ebayimg.com/images/g/DOsAAeSwsFZqXg~Y/s-l1200.png",
+  "colors": [
+   {
+    "name": "White",
+    "hex": "#f2f2ef",
+    "image": "https://i.ebayimg.com/images/g/DOsAAeSwsFZqXg~Y/s-l1200.png"
+   }
+  ],
+  "gallery": [
+   "https://i.ebayimg.com/images/g/DOsAAeSwsFZqXg~Y/s-l1200.png"
+  ],
+  "colorway": "White / Black",
+  "styleCode": "DD1391-100",
+  "description": "Low-top '80s basketball icon in two-tone white and black leather with a padded collar and rubber cupsole.",
+  "productUrl": "https://www.ebay.com/itm/186317992623",
+  "referenceUrl": null,
+  "specs": {
+   "Upper": "Leather",
+   "Category": "Lifestyle / Basketball"
+  }
+ },
+ {
+  "id": "nike-air-max-90",
+  "name": "Nike Air Max 90",
+  "brand": "Nike",
+  "type": "Lifestyle",
+  "price": 11440,
+  "priceUSD": 130,
+  "image": "https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/a/d/ad22b92Nike-IV4695-100_1.jpg?rnd=20200526195200&tr=w-1536",
+  "colors": [
+   {
+    "name": "White",
+    "hex": "#f2f2ef",
+    "image": "https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/a/d/ad22b92Nike-IV4695-100_1.jpg?rnd=20200526195200&tr=w-1536"
+   }
+  ],
+  "gallery": [
+   "https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/a/d/ad22b92Nike-IV4695-100_1.jpg?rnd=20200526195200&tr=w-1536"
+  ],
+  "colorway": "White / Black / Neutral",
+  "styleCode": "IV4695-100",
+  "description": "Heritage 1990 runner with a visible Max Air heel unit, stitched overlays, and classic Waffle outsole.",
+  "productUrl": "https://www.nike.in/nike-air-max-90/p/27763499",
+  "referenceUrl": null,
+  "specs": {
+   "Upper": "Mesh, leather, and synthetic overlays",
+   "Category": "Lifestyle / Running"
+  }
+ },
+ {
+  "id": "nike-air-max-1",
+  "name": "Nike Air Max 1",
+  "brand": "Nike",
+  "type": "Lifestyle",
+  "price": 12320,
+  "priceUSD": 140,
+  "image": "https://cdn-images.farfetch-contents.com/21/91/70/31/21917031_52049268_600.jpg",
+  "colors": [
+   {
+    "name": "White",
+    "hex": "#f2f2ef",
+    "image": "https://cdn-images.farfetch-contents.com/21/91/70/31/21917031_52049268_600.jpg"
+   }
+  ],
+  "gallery": [
+   "https://cdn-images.farfetch-contents.com/21/91/70/31/21917031_52049268_600.jpg"
+  ],
+  "colorway": "White / Black",
+  "styleCode": null,
+  "description": "The original 1987 Tinker Hatfield design that introduced visible Air cushioning to Nike footwear.",
+  "productUrl": "https://www.farfetch.com/in/shopping/women/nike-air-max-1-sneakers-item-21917031.aspx",
+  "referenceUrl": null,
+  "specs": {
+   "Upper": "Mesh and suede/leather mudguard",
+   "Category": "Lifestyle / Running"
+  }
+ },
+ {
+  "id": "nike-pegasus-41",
+  "name": "Nike Pegasus 41",
+  "brand": "Nike",
+  "type": "Running",
+  "price": null,
+  "priceUSD": null,
+  "image": "https://assets.myntassets.com/w_412,q_50,,dpr_3,fl_progressive,f_webp/assets/images/29870700/2024/5/31/59f43361-c839-4537-94fb-59ff661d3ba51717156288160NikePegasus41MensRoadRunningShoes1.jpg",
+  "colors": [
+   {
+    "name": "Black",
+    "hex": "#16171a",
+    "image": "https://assets.myntassets.com/w_412,q_50,,dpr_3,fl_progressive,f_webp/assets/images/29870700/2024/5/31/59f43361-c839-4537-94fb-59ff661d3ba51717156288160NikePegasus41MensRoadRunningShoes1.jpg"
+   }
+  ],
+  "gallery": [
+   "https://assets.myntassets.com/w_412,q_50,,dpr_3,fl_progressive,f_webp/assets/images/29870700/2024/5/31/59f43361-c839-4537-94fb-59ff661d3ba51717156288160NikePegasus41MensRoadRunningShoes1.jpg"
+  ],
+  "colorway": "Black / White",
+  "styleCode": null,
+  "description": "Everyday road running shoe pairing responsive ReactX foam with dual Air Zoom units in the forefoot and heel.",
+  "productUrl": "https://www.myntra.com/sports-shoes/nike/nike-pegasus-41-mens-lace-ups-road-running-shoes/29870700/buy",
+  "referenceUrl": null,
+  "specs": {
+   "Upper": "Engineered mesh",
+   "Category": "Road Running"
+  }
+ },
+ {
+  "id": "adidas-samba-og",
+  "name": "Adidas Samba OG",
+  "brand": "Adidas",
+  "type": "Lifestyle",
+  "price": 8800,
+  "priceUSD": 100,
+  "image": "https://crepdogcrew.com/cdn/shop/files/2_6912eeb6-7588-495f-bd0d-a8dcac60c22f.png?v=1755096740&width=1080",
+  "colors": [
+   {
+    "name": "White",
+    "hex": "#f2f2ef",
+    "image": "https://crepdogcrew.com/cdn/shop/files/2_6912eeb6-7588-495f-bd0d-a8dcac60c22f.png?v=1755096740&width=1080"
+   }
+  ],
+  "gallery": [
+   "https://crepdogcrew.com/cdn/shop/files/2_6912eeb6-7588-495f-bd0d-a8dcac60c22f.png?v=1755096740&width=1080"
+  ],
+  "colorway": "Cloud White / Core Black / Clear Granite",
+  "styleCode": "B75806",
+  "description": "Low-profile indoor soccer classic featuring serrated 3-Stripes, a suede T-toe overlay, and a gum rubber outsole.",
+  "productUrl": "https://crepdogcrew.com/products/adidas-samba-og-cloud-white-core-black?srsltid=AY6E9630zfPdbqe_n_Kzra8QXvYTU8i752vkvE6zHGuchysJbYZF0n9V",
+  "referenceUrl": null,
+  "specs": {
+   "Upper": "Full-grain leather with suede T-toe",
+   "Category": "Lifestyle / Indoor Soccer"
+  }
+ },
+ {
+  "id": "adidas-stan-smith",
+  "name": "Adidas Stan Smith",
+  "brand": "Adidas",
+  "type": "Lifestyle",
+  "price": null,
+  "priceUSD": null,
+  "image": "https://assets.adidas.com/images/w_500,f_auto,q_auto/69721f2e7c934d909168a80e00818569_faec/Stan_Smith_Shoes_White_M20324_db01_standard.jpg",
+  "colors": [
+   {
+    "name": "White",
+    "hex": "#f2f2ef",
+    "image": "https://assets.adidas.com/images/w_500,f_auto,q_auto/69721f2e7c934d909168a80e00818569_faec/Stan_Smith_Shoes_White_M20324_db01_standard.jpg"
+   }
+  ],
+  "gallery": [
+   "https://assets.adidas.com/images/w_500,f_auto,q_auto/69721f2e7c934d909168a80e00818569_faec/Stan_Smith_Shoes_White_M20324_db01_standard.jpg"
+  ],
+  "colorway": "Cloud White / Green",
+  "styleCode": "M20324 / II0029",
+  "description": "Minimalist court sneaker with perforated 3-Stripes, a clean white upper, and signature green heel tab.",
+  "productUrl": "https://www.adidas.co.in/stan-smith-shoes/II0029.html",
+  "referenceUrl": null,
+  "specs": {
+   "Upper": "Leather / Synthetic",
+   "Category": "Lifestyle / Tennis"
+  }
+ },
+ {
+  "id": "adidas-superstar",
+  "name": "Adidas Superstar",
+  "brand": "Adidas",
+  "type": "Lifestyle",
+  "price": null,
+  "priceUSD": null,
+  "image": "https://cdn-images.farfetch-contents.com/12/75/60/77/12756077_26912562_1000.jpg",
+  "colors": [
+   {
+    "name": "White",
+    "hex": "#f2f2ef",
+    "image": "https://cdn-images.farfetch-contents.com/12/75/60/77/12756077_26912562_1000.jpg"
+   }
+  ],
+  "gallery": [
+   "https://cdn-images.farfetch-contents.com/12/75/60/77/12756077_26912562_1000.jpg"
+  ],
+  "colorway": "White / Core Black / Gold Metallic",
+  "styleCode": null,
+  "description": "Iconic 1970s low-top basketball sneaker defined by its molded rubber shell toe and serrated 3-Stripes.",
+  "productUrl": "https://www.farfetch.com/in/shopping/women/adidas-superstar-whiteblackgold-sneakers-item-12756077.aspx",
+  "referenceUrl": null,
+  "specs": {
+   "Upper": "Leather with rubber shell toe",
+   "Category": "Lifestyle / Basketball"
+  }
+ },
+ {
+  "id": "adidas-gazelle-indoor",
+  "name": "Adidas Gazelle Indoor",
+  "brand": "Adidas",
+  "type": "Lifestyle",
+  "price": 10560,
+  "priceUSD": 120,
+  "image": "https://assets.adidas.com/images/w_500,f_auto,q_auto/1e936302ec8e46d9ac2d8168bcbdeda2_9366/Gazelle_Indoor_Shoes_Green_JI2062_HM53.jpg",
+  "colors": [
+   {
+    "name": "Green",
+    "hex": "#2f6b45",
+    "image": "https://assets.adidas.com/images/w_500,f_auto,q_auto/1e936302ec8e46d9ac2d8168bcbdeda2_9366/Gazelle_Indoor_Shoes_Green_JI2062_HM53.jpg"
+   }
+  ],
+  "gallery": [
+   "https://assets.adidas.com/images/w_500,f_auto,q_auto/1e936302ec8e46d9ac2d8168bcbdeda2_9366/Gazelle_Indoor_Shoes_Green_JI2062_HM53.jpg"
+  ],
+  "colorway": "Green / Cloud White / Gum",
+  "styleCode": "JI2062",
+  "description": "Retro indoor training silhouette crafted in rich green suede with contrast white 3-Stripes and a translucent gum sole.",
+  "productUrl": "https://www.adidas.co.in/gazelle-indoor-shoes/JI2062.html",
+  "referenceUrl": null,
+  "specs": {
+   "Upper": "Suede",
+   "Category": "Lifestyle / Terrace"
+  }
+ },
+ {
+  "id": "adidas-ultraboost-1-0",
+  "name": "Adidas Ultraboost 1.0",
+  "brand": "Adidas",
+  "type": "Running",
+  "price": 16720,
+  "priceUSD": 190,
+  "image": "https://assets.adidas.com/images/w_500,f_auto,q_auto/4ff790231b7f461baee3c291e96b74af_9366/ULTRABOOST_1.0_SHOES_Black_HQ4199_HM1.jpg",
+  "colors": [
+   {
+    "name": "Black",
+    "hex": "#16171a",
+    "image": "https://assets.adidas.com/images/w_500,f_auto,q_auto/4ff790231b7f461baee3c291e96b74af_9366/ULTRABOOST_1.0_SHOES_Black_HQ4199_HM1.jpg"
+   }
+  ],
+  "gallery": [
+   "https://assets.adidas.com/images/w_500,f_auto,q_auto/4ff790231b7f461baee3c291e96b74af_9366/ULTRABOOST_1.0_SHOES_Black_HQ4199_HM1.jpg"
+  ],
+  "colorway": "Core Black",
+  "styleCode": "HQ4199",
+  "description": "Sock-like Primeknit runner built on full-length Boost cushioning and a Continental Rubber Stretchweb outsole.",
+  "productUrl": "https://www.adidas.co.in/ultraboost-1.0-shoes/HQ4199.html",
+  "referenceUrl": null,
+  "specs": {
+   "Upper": "Primeknit",
+   "Category": "Running / Lifestyle"
+  }
+ },
+ {
+  "id": "converse-chuck-taylor-all-star-classic-high",
+  "name": "Converse Chuck Taylor All Star Classic High",
+  "brand": "Converse",
+  "type": "Lifestyle",
+  "price": 5720,
+  "priceUSD": 65,
+  "image": "https://converse.in/cdn/shop/files/m3310c_a_107x1-web.jpg?v=1785503361",
+  "colors": [
+   {
+    "name": "Black",
+    "hex": "#16171a",
+    "image": "https://converse.in/cdn/shop/files/m3310c_a_107x1-web.jpg?v=1785503361"
+   }
+  ],
+  "gallery": [
+   "https://converse.in/cdn/shop/files/m3310c_a_107x1-web.jpg?v=1785503361"
+  ],
+  "colorway": "Black Monochrome",
+  "styleCode": "M3310C",
+  "description": "Timeless high-top canvas sneaker with the signature All Star ankle patch, rubber toe cap, and vulcanized outsole.",
+  "productUrl": "https://converse.in/products/chuck-taylor-all-star-classic-m3310c-black?srsltid=AY6E960634nmmh0lUvifiEAISFjDRYYxFSGRurTg6aNTVkDvlUPyJEKp",
+  "referenceUrl": null,
+  "specs": {
+   "Upper": "Canvas",
+   "Category": "Lifestyle"
+  }
+ },
+ {
+  "id": "converse-chuck-70-vintage-canvas-high",
+  "name": "Converse Chuck 70 Vintage Canvas High",
+  "brand": "Converse",
+  "type": "Lifestyle",
+  "price": 8360,
+  "priceUSD": 95,
+  "image": "https://converse.in/cdn/shop/files/162050c_a_107x1-web_1.jpg?v=1785503412",
+  "colors": [
+   {
+    "name": "Black",
+    "hex": "#16171a",
+    "image": "https://converse.in/cdn/shop/files/162050c_a_107x1-web_1.jpg?v=1785503412"
+   }
+  ],
+  "gallery": [
+   "https://converse.in/cdn/shop/files/162050c_a_107x1-web_1.jpg?v=1785503412"
+  ],
+  "colorway": "Black / Egret / Black",
+  "styleCode": "162050C",
+  "description": "Upgraded 1970s-inspired Chuck Taylor with heavier canvas, OrthoLite cushioning, winged tongue stitching, and glossy egret foxing.",
+  "productUrl": "https://converse.in/products/unisex-converse-chuck-70-canvas-high-top-162050c-black?srsltid=AY6E960JLTLEUUuxpFeksq98bJC0_0lEDANLASjgRyOVW4PlKRiE2AKx",
+  "referenceUrl": null,
+  "specs": {
+   "Upper": "Heavyweight 12oz organic canvas",
+   "Category": "Lifestyle"
+  }
+ },
+ {
+  "id": "converse-run-star-hike-platform-high",
+  "name": "Converse Run Star Hike Platform High",
+  "brand": "Converse",
+  "type": "Lifestyle",
+  "price": 9680,
+  "priceUSD": 110,
+  "image": "https://assets.myntassets.com/h_1440,q_75,w_1080/v1/assets/images/2025/MAY/24/OQA5P03g_44f524935b5d4205bf24edf2d0f3fc3f.jpg",
+  "colors": [
+   {
+    "name": "Black",
+    "hex": "#16171a",
+    "image": "https://assets.myntassets.com/h_1440,q_75,w_1080/v1/assets/images/2025/MAY/24/OQA5P03g_44f524935b5d4205bf24edf2d0f3fc3f.jpg"
+   }
+  ],
+  "gallery": [
+   "https://assets.myntassets.com/h_1440,q_75,w_1080/v1/assets/images/2025/MAY/24/OQA5P03g_44f524935b5d4205bf24edf2d0f3fc3f.jpg"
+  ],
+  "colorway": "Black / White / Gum",
+  "styleCode": null,
+  "description": "Chunky platform high-top combining classic Chuck Taylor upper styling with a jagged two-tone lugged rubber sole.",
+  "productUrl": "https://www.myntra.com/casual-shoes/converse/converse-unisex-run-star-hike-platform-foundational-leather-high-top-sneaker/34447360/buy",
+  "referenceUrl": null,
+  "specs": {
+   "Upper": "Leather",
+   "Category": "Lifestyle / Platform"
+  }
+ },
+ {
+  "id": "converse-cons-one-star-pro-suede-low",
+  "name": "Converse CONS One Star Pro Suede Low",
+  "brand": "Converse",
+  "type": "Lifestyle",
+  "price": 7480,
+  "priceUSD": 85,
+  "image": "https://converse.in/cdn/shop/files/171327c_a_107x1-web_1.jpg?v=1785503426",
+  "colors": [
+   {
+    "name": "Black",
+    "hex": "#16171a",
+    "image": "https://converse.in/cdn/shop/files/171327c_a_107x1-web_1.jpg?v=1785503426"
+   }
+  ],
+  "gallery": [
+   "https://converse.in/cdn/shop/files/171327c_a_107x1-web_1.jpg?v=1785503426"
+  ],
+  "colorway": "Black / White",
+  "styleCode": "171327C",
+  "description": "Skate-ready low-top featuring durable suede, CX foam cushioning, and a traction rubber outsole with the classic star logo.",
+  "productUrl": "https://converse.in/products/unisex-converse-cons-one-star-pro-suede-low-top-171327c-black?srsltid=AY6E963q3aI_0BFrorcaZBbdvnski3JCvP5ojMEpIUUP-25h5iIAFtPN",
+  "referenceUrl": null,
+  "specs": {
+   "Upper": "Rubber-backed suede",
+   "Category": "Skateboarding / Lifestyle"
+  }
+ },
+ {
+  "id": "new-balance-550",
+  "name": "New Balance 550",
+  "brand": "New Balance",
+  "type": "Lifestyle",
+  "price": 9680,
+  "priceUSD": 110,
+  "image": "https://cdn-images.farfetch-contents.com/16/06/11/87/16061187_30244746_1000.jpg",
+  "colors": [
+   {
+    "name": "White",
+    "hex": "#f2f2ef",
+    "image": "https://cdn-images.farfetch-contents.com/16/06/11/87/16061187_30244746_1000.jpg"
+   }
+  ],
+  "gallery": [
+   "https://cdn-images.farfetch-contents.com/16/06/11/87/16061187_30244746_1000.jpg"
+  ],
+  "colorway": "White / Green",
+  "styleCode": "BB550",
+  "description": "Revived 1989 low-top basketball sneaker featuring clean white leather, forest green accents, and a sturdy rubber cupsole.",
+  "productUrl": "https://www.farfetch.com/in/shopping/women/new-balance-x-aime-leon-dore-550-green-sneakers-item-16061187.aspx",
+  "referenceUrl": null,
+  "specs": {
+   "Upper": "Leather with perforated panels",
+   "Category": "Lifestyle / Basketball"
+  }
+ },
+ {
+  "id": "new-balance-574-core",
+  "name": "New Balance 574 Core",
+  "brand": "New Balance",
+  "type": "Lifestyle",
+  "price": 8800,
+  "priceUSD": 99.95,
+  "image": "https://cdn-images.farfetch-contents.com/20/24/58/67/20245867_50150678_600.jpg",
+  "colors": [
+   {
+    "name": "Grey",
+    "hex": "#9a9a9f",
+    "image": "https://cdn-images.farfetch-contents.com/20/24/58/67/20245867_50150678_600.jpg"
+   }
+  ],
+  "gallery": [
+   "https://cdn-images.farfetch-contents.com/20/24/58/67/20245867_50150678_600.jpg"
+  ],
+  "colorway": "Grey / White",
+  "styleCode": null,
+  "description": "Released in 1988, the versatile 574 blends road and trail running heritage with ENCAP midsole cushioning and a roomy toe box.",
+  "productUrl": "https://www.farfetch.com/in/shopping/women/new-balance-574-core-low-top-sneakers-item-20245867.aspx",
+  "referenceUrl": null,
+  "specs": {
+   "Upper": "Suede and mesh",
+   "Category": "Lifestyle"
+  }
+ },
+ {
+  "id": "new-balance-made-in-usa-990v6",
+  "name": "New Balance Made in USA 990v6",
+  "brand": "New Balance",
+  "type": "Lifestyle",
+  "price": 17600,
+  "priceUSD": 199.95,
+  "image": "https://cdn-images.farfetch-contents.com/32/44/46/76/32444676_62538188_1000.jpg",
+  "colors": [
+   {
+    "name": "Grey",
+    "hex": "#9a9a9f",
+    "image": "https://cdn-images.farfetch-contents.com/32/44/46/76/32444676_62538188_1000.jpg"
+   }
+  ],
+  "gallery": [
+   "https://cdn-images.farfetch-contents.com/32/44/46/76/32444676_62538188_1000.jpg"
+  ],
+  "colorway": "Grey",
+  "styleCode": null,
+  "description": "Sixth iteration of the flagship 990 series, adding FuelCell midsole foam to the classic Made in USA grey suede-and-mesh upper.",
+  "productUrl": "https://www.farfetch.com/in/shopping/men/new-balance-made-in-usa-990v6-shoes-item-32444676.aspx",
+  "referenceUrl": null,
+  "specs": {
+   "Upper": "Pigskin suede, synthetic, and mesh",
+   "Category": "Lifestyle / Heritage Running"
+  }
+ },
+ {
+  "id": "new-balance-2002r",
+  "name": "New Balance 2002R",
+  "brand": "New Balance",
+  "type": "Lifestyle",
+  "price": 12760,
+  "priceUSD": 145,
+  "image": "https://nb.scene7.com/is/image/NB/m2002rst_nb_02_i?$dw_detail_gallery$",
+  "colors": [
+   {
+    "name": "Grey",
+    "hex": "#9a9a9f",
+    "image": "https://nb.scene7.com/is/image/NB/m2002rst_nb_02_i?$dw_detail_gallery$"
+   }
+  ],
+  "gallery": [
+   "https://nb.scene7.com/is/image/NB/m2002rst_nb_02_i?$dw_detail_gallery$"
+  ],
+  "colorway": "Grey / Slate",
+  "styleCode": "M2002RST",
+  "description": "2010s-inspired technical runner combining premium suede and mesh overlays with ABZORB and N-ergy shock-absorbing cushioning.",
+  "productUrl": "https://www.newbalance.com/pd/2002r/M2002RV1-41769-PMG-NA.html",
+  "referenceUrl": null,
+  "specs": {
+   "Upper": "Suede and breathable mesh",
+   "Category": "Lifestyle / Running"
+  }
+ },
+ {
+  "id": "new-balance-327",
+  "name": "New Balance 327",
+  "brand": "New Balance",
+  "type": "Lifestyle",
+  "price": 8800,
+  "priceUSD": 100,
+  "image": "https://assets.myntassets.com/w_412,q_50,,dpr_3,fl_progressive,f_webp/assets/images/2026/MAY/15/pNZRddoF_0d79d810aa9b42f188b592db57d819ba.jpg",
+  "colors": [
+   {
+    "name": "Beige",
+    "hex": "#d9cbb0",
+    "image": "https://assets.myntassets.com/w_412,q_50,,dpr_3,fl_progressive,f_webp/assets/images/2026/MAY/15/pNZRddoF_0d79d810aa9b42f188b592db57d819ba.jpg"
+   }
+  ],
+  "gallery": [
+   "https://assets.myntassets.com/w_412,q_50,,dpr_3,fl_progressive,f_webp/assets/images/2026/MAY/15/pNZRddoF_0d79d810aa9b42f188b592db57d819ba.jpg"
+  ],
+  "colorway": "Beige / Off-White / Navy",
+  "styleCode": null,
+  "description": "1970s-inspired lifestyle runner characterized by an oversized asymmetrical 'N' logo and a wrap-around studded lugged outsole.",
+  "productUrl": "https://www.myntra.com/casual-shoes/newbalance/new-balance-men-beige--off-white-solid-327-sneakers/19463716/buy",
+  "referenceUrl": null,
+  "specs": {
+   "Upper": "Suede and nylon",
+   "Category": "Lifestyle"
+  }
+ },
+ {
+  "id": "air-jordan-1-retro-high-og-chicago",
+  "name": "Air Jordan 1 Retro High OG (Chicago)",
+  "brand": "Jordan",
+  "type": "Lifestyle",
+  "price": 15840,
+  "priceUSD": 180,
+  "image": "https://cdn-images.farfetch-contents.com/13/15/76/97/13157697_21516296_1000.jpg",
+  "colors": [
+   {
+    "name": "Red",
+    "hex": "#b8272f",
+    "image": "https://cdn-images.farfetch-contents.com/13/15/76/97/13157697_21516296_1000.jpg"
+   }
+  ],
+  "gallery": [
+   "https://cdn-images.farfetch-contents.com/13/15/76/97/13157697_21516296_1000.jpg"
+  ],
+  "colorway": "Varsity Red / Black / White",
+  "styleCode": null,
+  "description": "Iconic 1985 high-top basketball sneaker featuring Chicago Bulls colorblocking, Nike Air tongue branding, and the Wings logo.",
+  "productUrl": "https://www.farfetch.com/in/shopping/men/jordan-air-jordan-1-retro-high-og-chicago-sneakers-item-13157697.aspx",
+  "referenceUrl": null,
+  "specs": {
+   "Upper": "Full-grain leather",
+   "Category": "Lifestyle / Basketball"
+  }
+ },
+ {
+  "id": "air-jordan-4-retro-bred",
+  "name": "Air Jordan 4 Retro (Bred)",
+  "brand": "Jordan",
+  "type": "Lifestyle",
+  "price": 20240,
+  "priceUSD": 230,
+  "image": "https://cdn-images.farfetch-contents.com/14/07/65/19/14076519_18662956_1000.jpg",
+  "colors": [
+   {
+    "name": "Black",
+    "hex": "#16171a",
+    "image": "https://cdn-images.farfetch-contents.com/14/07/65/19/14076519_18662956_1000.jpg"
+   }
+  ],
+  "gallery": [
+   "https://cdn-images.farfetch-contents.com/14/07/65/19/14076519_18662956_1000.jpg"
+  ],
+  "colorway": "Black / Fire Red / Cement Grey",
+  "styleCode": null,
+  "description": "1989 Tinker Hatfield silhouette featuring supportive wing eyelets, quarter-panel netting, and visible Air cushioning in the heel.",
+  "productUrl": "https://www.farfetch.com/in/shopping/women/jordan-air-jordan-4-retro-bred-2019-sneakers-item-14076519.aspx",
+  "referenceUrl": null,
+  "specs": {
+   "Upper": "Nubuck / Leather with mesh netting",
+   "Category": "Lifestyle / Basketball"
+  }
+ },
+ {
+  "id": "vans-old-skool",
+  "name": "Vans Old Skool",
+  "brand": "Vans",
+  "type": "Lifestyle",
+  "price": 6160,
+  "priceUSD": 70,
+  "image": "https://assets.myntassets.com/assets/images/1499527/2016/9/17/11474092205294-Vans-Unisex-Black-Solid-Regular-Sneakers-8321474092205173-2.jpg",
+  "colors": [
+   {
+    "name": "Black",
+    "hex": "#16171a",
+    "image": "https://assets.myntassets.com/assets/images/1499527/2016/9/17/11474092205294-Vans-Unisex-Black-Solid-Regular-Sneakers-8321474092205173-2.jpg"
+   }
+  ],
+  "gallery": [
+   "https://assets.myntassets.com/assets/images/1499527/2016/9/17/11474092205294-Vans-Unisex-Black-Solid-Regular-Sneakers-8321474092205173-2.jpg"
+  ],
+  "colorway": "Black / White",
+  "styleCode": null,
+  "description": "Classic low-top skate shoe that debuted the signature Vans Sidestripe, paired with reinforced toe caps and waffle rubber outsoles.",
+  "productUrl": "https://www.myntra.com/casual-shoes/vans/vans-unisex-black-solid-old-skool-sneakers/1499527/buy",
+  "referenceUrl": null,
+  "specs": {
+   "Upper": "Suede and canvas",
+   "Category": "Skateboarding / Lifestyle"
+  }
+ },
+ {
+  "id": "puma-suede-classic-xxi",
+  "name": "Puma Suede Classic XXI",
+  "brand": "Puma",
+  "type": "Lifestyle",
+  "price": 6600,
+  "priceUSD": 75,
+  "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/399781/01/sv01/fnd/IND/fmt/png/Suede-Classic-Sneakers",
+  "colors": [
+   {
+    "name": "Black",
+    "hex": "#16171a",
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/399781/01/sv01/fnd/IND/fmt/png/Suede-Classic-Sneakers"
+   }
+  ],
+  "gallery": [
+   "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/399781/01/sv01/fnd/IND/fmt/png/Suede-Classic-Sneakers"
+  ],
+  "colorway": "Puma Black / Puma White",
+  "styleCode": "399781",
+  "description": "Heritage 1968 low-top sneaker crafted with a full suede upper, signature Puma Formstrip, and durable rubber outsole.",
+  "productUrl": "https://in.puma.com/in/en/pd/suede-classic-sneakers/399781?srsltid=AY6E963Upqp9axoJacuef8ufXCNJFLfT14Lf6-RBbEkiMxh70pFq_9SS",
+  "referenceUrl": null,
+  "specs": {
+   "Upper": "Suede",
+   "Category": "Lifestyle"
+  }
+ },
+ {
+  "id": "asics-gel-kayano-14",
+  "name": "ASICS Gel-Kayano 14",
+  "brand": "ASICS",
+  "type": "Lifestyle",
+  "price": 13200,
+  "priceUSD": 150,
+  "image": "https://www.asics.co.in/media/catalog/product/1/2/1203a537_002_sl_lt_glb.jpg?optimize=high&bg-color=255,255,255&fit=bounds&height=&width=",
+  "colors": [
+   {
+    "name": "Black",
+    "hex": "#16171a",
+    "image": "https://www.asics.co.in/media/catalog/product/1/2/1203a537_002_sl_lt_glb.jpg?optimize=high&bg-color=255,255,255&fit=bounds&height=&width="
+   }
+  ],
+  "gallery": [
+   "https://www.asics.co.in/media/catalog/product/1/2/1203a537_002_sl_lt_glb.jpg?optimize=high&bg-color=255,255,255&fit=bounds&height=&width="
+  ],
+  "colorway": "Black / Pure Silver",
+  "styleCode": "1203A537-002",
+  "description": "Late-2000s aesthetic runner featuring layered metallic overlays, GEL technology cushioning, and a TRUSSTIC support system.",
+  "productUrl": "https://www.asics.co.in/1203a537-002-gel-kayano-14.html?srsltid=AY6E962jIVMXXV0Xu_uehkrMs84Xx5PheBJ1IQVila0GY-TD_mEUZCC-",
+  "referenceUrl": null,
+  "specs": {
+   "Upper": "Mesh and synthetic leather",
+   "Category": "Lifestyle / Heritage Running"
+  }
+ },
+ {
+  "id": "nike-air-force",
+  "name": "Nike Air Jordan 1",
+  "type": "Nike",
+  "price": 7999,
+  "image": "Images/shoe3.png",
+  "colors": [
+   {
+    "name": "Moss",
+    "hex": "#5d6650",
+    "image": "Images/shoe3.png"
+   },
+   {
+    "name": "Slate",
+    "hex": "#55575c",
+    "image": "Images/shoe3.png"
+   }
+  ],
+  "gallery": [
+   "Images/shoe3.png"
+  ],
+  "specs": {
+   "Weight": "345 g",
+   "Drop": "6 mm",
+   "Upper": "Waterproof membrane",
+   "Midsole": "Dual-density foam",
+   "Outsole": "5 mm lugs",
+   "Best for": "Wet trails"
+  }
+ },
+ {
+  "id": "air-max",
+  "name": "Air Max",
+  "type": "Nike",
+  "price": 10499,
+  "image": "Images/shoe1.png",
+  "colors": [
+   {
+    "name": "Ice",
+    "hex": "#e4ecf2",
+    "image": "Images/shoe1.png"
+   },
+   {
+    "name": "Onyx",
+    "hex": "#111111",
+    "image": "Images/shoe1.png"
+   }
+  ],
+  "gallery": [
+   "Images/shoe1.png"
+  ],
+  "specs": {
+   "Weight": "360 g",
+   "Drop": "10 mm",
+   "Upper": "Mesh + synthetic",
+   "Midsole": "Visible air unit",
+   "Outsole": "Waffle rubber",
+   "Best for": "All-day comfort"
+  }
+ },
+ {
+  "id": "summit-pro",
+  "name": "Air Jordan 4 Retro",
+  "type": "Nike",
+  "price": 12999,
+  "image": "Images/shoe4.png",
+  "colors": [
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "image": "Images/shoe4.png"
+   }
+  ],
+  "gallery": [
+   "Images/shoe4.png"
+  ],
+  "specs": {
+   "Weight": "290 g",
+   "Drop": "4 mm",
+   "Upper": "Matryx-style weave",
+   "Midsole": "Carbon plate + foam",
+   "Outsole": "Sticky rubber",
+   "Best for": "Mountain racing"
+  }
+ },
+
+ {
+  "id": "nike-air-force",
+  "name": "Air Jordan 4 Retro",
+  "type": "Nike",
+  "price": 12999,
+  "image": "Images/shoe8.png",
+  "colors": [
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "image": "Images/shoe8.png"
+   }
+  ],
+  "gallery": [
+   "Images/shoe8.png"
+  ],
+  "specs": {
+   "Weight": "290 g",
+   "Drop": "4 mm",
+   "Upper": "Matryx-style weave",
+   "Midsole": "Carbon plate + foam",
+   "Outsole": "Sticky rubber",
+   "Best for": "Mountain racing"
+  }
+ }
+]
