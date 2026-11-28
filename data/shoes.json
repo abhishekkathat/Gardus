@@ -780,7 +780,7 @@
   "id": "nike-air-force",
   "name": "Nike Air Force 1",
   "type": "Nike",
-  "price": 7499,
+  "price": 7995,
   "image": "Images/shoe10.png",
   "colors": [
    {
@@ -793,7 +793,7 @@
    "Images/shoe10.png"
   ],
   "specs": {
-   "Weight": "290 g",
+   "Weight": "270 g",
    "Drop": "4 mm",
    "Upper": "Matryx-style weave",
    "Midsole": "Carbon plate + foam",
