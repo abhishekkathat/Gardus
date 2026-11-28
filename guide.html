@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="referrer" content="same-origin" />
+  <title>Gardus — Sneaker Buying Guide</title>
+  <meta name="description" content="The definitive sneaker buying guide: find your silhouette, decode materials, size correctly, inspect quality and care for your pairs." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=IBM+Plex+Mono:wght@500&display=swap" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="bg" aria-hidden="true"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div>
+
+  <header class="nav glass">
+    <a href="index.html" class="logo" aria-label="Gardus home">GARDUS</a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="gallery.html">Gallery</a>
+      <a href="guide.html" class="nav-cmp nav-guide" aria-label="Buying guide" title="Buying guide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5C4 4.7 4.7 4 5.5 4H11v16H5.5C4.7 20 4 19.3 4 18.5z"/><path d="M20 5.5c0-.8-.7-1.5-1.5-1.5H13v16h5.5c.8 0 1.5-.7 1.5-1.5z"/><path d="M6.5 8h2.5M6.5 11h2.5M15 8h2.5M15 11h2.5"/></svg></a>
+      <a href="compare.html" class="nav-cmp" aria-label="Compare"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="7" height="14" rx="2"/><rect x="14" y="5" width="7" height="14" rx="2"/></svg><span class="nav-count" id="navCount" hidden></span></a>
+    </nav>
+  </header>
+
+  <main class="guide" id="guide">
+    <nav class="g-pills glass" aria-label="Guide sections"><a href="#rules">Golden rules</a><a href="#match">Quick match</a><a href="#anatomy">Anatomy</a><a href="#materials">Materials</a><a href="#ride">Sole &amp; ride tech</a><a href="#fit">Feet &amp; fit</a><a href="#sizing">Size converter</a><a href="#lacing">Lacing</a><a href="#activity">By activity</a><a href="#matrix">Use-case matrix</a><a href="#weather">Weather</a><a href="#checklist">Quality check</a><a href="#tiers">Price tiers</a><a href="#replace">When to replace</a><a href="#care">Care &amp; authenticity</a></nav>
+
+    <div class="g-layout">
+      <aside class="g-toc" aria-label="Contents">
+        <span class="mono">Contents</span>
+        <a href="#rules">Golden rules</a>
+        <a href="#match">Quick match</a>
+        <a href="#anatomy">Anatomy</a>
+        <a href="#materials">Materials</a>
+        <a href="#ride">Sole &amp; ride tech</a>
+        <a href="#fit">Feet &amp; fit</a>
+        <a href="#sizing">Size converter</a>
+        <a href="#lacing">Lacing</a>
+        <a href="#activity">By activity</a>
+        <a href="#matrix">Use-case matrix</a>
+        <a href="#weather">Weather</a>
+        <a href="#checklist">Quality check</a>
+        <a href="#tiers">Price tiers</a>
+        <a href="#replace">When to replace</a>
+        <a href="#care">Care &amp; authenticity</a>
+      </aside>
+
+      <div class="g-body">
+        <section class="g-sec g-hero" id="rules" aria-labelledby="gTitle">
+          <span class="g-chip" id="gRead">12 min read</span>
+          <h1 id="gTitle" data-split>The sneaker buying guide.</h1>
+          <p class="g-lede">Everything that decides whether a pair is right for you: parts, materials, ride, fit, lacing, weather, price and care.</p>
+          <ol class="g-rules" id="gRules"></ol>
+        </section>
+
+        <section class="g-sec" id="match" aria-labelledby="h-match">
+          <header class="g-head"><span class="mono">01</span><h2 id="h-match">Quick match</h2><p>Three questions to find the type of sneaker that suits you.</p></header>
+          <form class="g-quiz glass" id="gQuiz" aria-label="Find your silhouette"></form>
+          <div class="g-match glass" id="gMatch" aria-live="polite"></div>
+        </section>
+
+        <section class="g-sec" id="anatomy" aria-labelledby="h-anatomy">
+          <header class="g-head"><span class="mono">02</span><h2 id="h-anatomy">Anatomy of a sneaker</h2><p>Tap a part to see what it does, the options and how long each lasts.</p></header>
+          <div class="g-anatomy">
+            <div class="g-diagram glass">
+              <svg viewBox="0 0 600 300" aria-hidden="true" fill="none" stroke="#12141a" stroke-linecap="round" stroke-linejoin="round">
+                <!-- outsole -->
+                <path d="M40 236 L560 236 C574 236 580 246 576 256 C572 266 560 270 548 270 L58 270 C44 270 34 262 36 250 Z" stroke-width="3" fill="#e9ebf0"/>
+                <path d="M80 270 v6 M130 270 v6 M180 270 v6 M230 270 v6 M280 270 v6 M330 270 v6 M380 270 v6 M430 270 v6 M480 270 v6 M530 270 v6" stroke-width="2"/>
+                <!-- midsole -->
+                <path d="M44 236 C40 214 48 200 64 196 L520 196 C552 198 572 214 568 236 Z" stroke-width="3" fill="#fff"/>
+                <!-- upper -->
+                <path d="M64 196 C60 150 70 96 92 74 L150 66 C176 104 214 124 262 130 L420 150 C480 160 530 172 552 196" stroke-width="3" fill="#f6f7fa"/>
+                <!-- heel counter -->
+                <path d="M64 196 C60 160 66 116 82 90 C96 120 110 160 112 196" stroke-width="2.5" fill="#dfe2ea"/>
+                <!-- collar -->
+                <path d="M92 74 C110 60 136 58 150 66" stroke-width="5"/>
+                <!-- insole (inside) -->
+                <path d="M80 190 C160 182 360 184 540 190" stroke-width="2" stroke-dasharray="6 7"/>
+                <!-- laces -->
+                <path d="M200 112 l22 14 M228 120 l22 14 M256 128 l22 14 M284 134 l22 14" stroke-width="3"/>
+                <!-- toe cap stitch -->
+                <path d="M440 156 C470 160 500 176 512 196" stroke-width="2" stroke-dasharray="4 6"/>
+              </svg>
+              <div class="g-pins" id="gPins"></div>
+            </div>
+            <div class="g-spec glass" id="gSpec" aria-live="polite"></div>
+          </div>
+        </section>
+
+        <section class="g-sec" id="materials" aria-labelledby="h-materials">
+          <header class="g-head"><span class="mono">03</span><h2 id="h-materials">Upper materials</h2><p>How each material breathes, lasts, handles weather and how much care it needs.</p></header>
+          <div class="g-table-wrap glass"><table class="g-table" id="gMaterials"></table></div>
+        </section>
+
+        <section class="g-sec" id="ride" aria-labelledby="h-ride">
+          <header class="g-head"><span class="mono">04</span><h2 id="h-ride">Sole &amp; ride tech</h2><p>The words on spec sheets, explained in one line each.</p></header>
+          <dl class="g-defs" id="gTech"></dl>
+        </section>
+
+        <section class="g-sec" id="fit" aria-labelledby="h-fit">
+          <header class="g-head"><span class="mono">05</span><h2 id="h-fit">Feet &amp; fit</h2><p>Know your arch, then check five things every time you try a pair on.</p></header>
+          <div class="g-feet" id="gFeet"></div>
+          <h3 class="g-sub">The five-point fit check</h3>
+          <ol class="g-steps" id="gFitChecks"></ol>
+        </section>
+
+        <section class="g-sec" id="sizing" aria-labelledby="h-sizing">
+          <header class="g-head"><span class="mono">06</span><h2 id="h-sizing">Size converter</h2><p>Enter your foot length to get US, UK and EU sizes, adjusted for the brand.</p></header>
+          <div class="g-sizing">
+            <div class="g-size-tool glass">
+              <div class="g-fields">
+                <label>Foot length (cm)
+                  <input type="number" id="gCm" min="20" max="33" step="0.1" value="26.5" inputmode="decimal" />
+                </label>
+                <label>Brand
+                  <select id="gBrand"></select>
+                </label>
+              </div>
+              <div id="gSizes" aria-live="polite"></div>
+            </div>
+            <aside class="g-tipbox" aria-label="Fit tips">
+              <span class="mono">Pro tips</span>
+              <ul id="gTips"></ul>
+            </aside>
+          </div>
+        </section>
+
+        <section class="g-sec" id="lacing" aria-labelledby="h-lacing">
+          <header class="g-head"><span class="mono">07</span><h2 id="h-lacing">Lacing that fixes fit</h2><p>Small lacing changes solve heel slip, pressure points and tight toes.</p></header>
+          <div class="g-tabs" id="gLaceTabs" role="tablist" aria-label="Lacing techniques"></div>
+          <div class="g-panel glass" id="gLacePanel" role="tabpanel" aria-live="polite"></div>
+        </section>
+
+        <section class="g-sec" id="activity" aria-labelledby="h-activity">
+          <header class="g-head"><span class="mono">08</span><h2 id="h-activity">By activity</h2><p>What to look for, depending on how the pair will be used.</p></header>
+          <div class="g-tabs" id="gActTabs" role="tablist" aria-label="Activities"></div>
+          <div class="g-panel glass" id="gActPanel" role="tabpanel" aria-live="polite"></div>
+        </section>
+
+        <section class="g-sec" id="matrix" aria-labelledby="h-matrix">
+          <header class="g-head"><span class="mono">09</span><h2 id="h-matrix">Use-case matrix</h2><p>Five core sneaker types compared side by side. Filter by what you need.</p></header>
+          <div class="g-filters" id="gFilters" role="group" aria-label="Filter by need"></div>
+          <div class="g-table-wrap glass"><table class="g-table" id="gMatrix"></table></div>
+        </section>
+
+        <section class="g-sec" id="weather" aria-labelledby="h-weather">
+          <header class="g-head"><span class="mono">10</span><h2 id="h-weather">Weather &amp; seasons</h2><p>The right materials for heat, rain and cold.</p></header>
+          <div class="g-weather" id="gWeather"></div>
+        </section>
+
+        <section class="g-sec" id="checklist" aria-labelledby="h-checklist">
+          <header class="g-head"><span class="mono">11</span><h2 id="h-checklist">Quality inspection</h2><p>Run through these checks in store or when you unbox a pair.</p></header>
+          <div class="g-check-card glass">
+            <div class="g-progress"><div class="g-progress-bar" id="gProgress"></div>
+              <span class="mono" id="gProgressText">0 / 5 checks</span>
+              <button type="button" class="g-reset" id="gReset">Reset</button></div>
+            <ul class="g-checklist" id="gChecklist"></ul>
+          </div>
+        </section>
+
+        <section class="g-sec" id="tiers" aria-labelledby="h-tiers">
+          <header class="g-head"><span class="mono">12</span><h2 id="h-tiers">Price tiers</h2><p>Where your money actually goes, and where returns start to drop off.</p></header>
+          <div class="g-tiers" id="gTiers"></div>
+        </section>
+
+        <section class="g-sec" id="replace" aria-labelledby="h-replace">
+          <header class="g-head"><span class="mono">13</span><h2 id="h-replace">When to replace</h2><p>Signs a pair has stopped protecting you.</p></header>
+          <ul class="g-steps g-steps-plain" id="gReplace"></ul>
+        </section>
+
+        <section class="g-sec" id="care" aria-labelledby="h-care">
+          <header class="g-head"><span class="mono">14</span><h2 id="h-care">Care &amp; authenticity</h2><p>Make pairs last longer and avoid fakes.</p></header>
+          <div class="g-care glass" id="gCare"></div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-foot">
+    <a href="index.html" class="logo" aria-label="Gardus home">GARDUS</a>
+    <nav class="f-links" aria-label="Footer">
+      <a href="gallery.html">Collection</a>
+      <a href="compare.html">Compare</a>
+      <a href="guide.html">Buying guide</a>
+      <a href="index.html#ai">Gardus AI</a>
+    </nav>
+    <span class="f-copy">© 2026</span>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <!-- core.js: data + shared UI; phir ai.js aur is page ki script -->
+  <script src="js/core.js" data-then="ai.js guide.js"></script>
+</body>
+</html>

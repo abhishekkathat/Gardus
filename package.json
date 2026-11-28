@@ -1,0 +1,12 @@
+{
+  "name": "gardus",
+  "private": true,
+  "description": "Gardus sneaker lab: static site plus a small server for the Claude-powered chat.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.14.0"
+  }
+}

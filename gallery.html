@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="referrer" content="same-origin" />
+  <title>Gardus — Gallery</title>
+  <meta name="description" content="The Gardus collection: filter, sort and compare every sneaker in the lab." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=IBM+Plex+Mono:wght@500&display=swap" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="bg" aria-hidden="true"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div>
+
+  <header class="nav glass">
+    <a href="index.html" class="logo" aria-label="Gardus home">GARDUS</a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="gallery.html">Gallery</a>
+      <a href="guide.html" class="nav-cmp nav-guide" aria-label="Buying guide" title="Buying guide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5C4 4.7 4.7 4 5.5 4H11v16H5.5C4.7 20 4 19.3 4 18.5z"/><path d="M20 5.5c0-.8-.7-1.5-1.5-1.5H13v16h5.5c.8 0 1.5-.7 1.5-1.5z"/><path d="M6.5 8h2.5M6.5 11h2.5M15 8h2.5M15 11h2.5"/></svg></a>
+      <a href="compare.html" class="nav-cmp" aria-label="Compare"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="7" height="14" rx="2"/><rect x="14" y="5" width="7" height="14" rx="2"/></svg><span class="nav-count" id="navCount" hidden></span></a>
+    </nav>
+  </header>
+
+  <main class="gallery-page" id="gallery">
+    <div class="sec-head">
+      <h1 data-split>Collection</h1>
+    </div>
+    <!-- one grid: search · sort · Filters (a single label that expands into the panel) -->
+    <div class="gal-layout" id="galLayout">
+      <label class="gallery-search glass">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg>
+        <input id="search" data-search type="search" placeholder="Search sneakers…" aria-label="Search sneakers" />
+      </label>
+      <label class="sort glass">Sort
+        <select id="sort">
+          <option value="featured">Featured</option>
+          <option value="price-asc">Price: low to high</option>
+          <option value="price-desc">Price: high to low</option>
+          <option value="weight">Lightest first</option>
+          <option value="drop">Lowest drop</option>
+          <option value="name">Name A–Z</option>
+        </select>
+      </label>
+      <aside class="fside glass" id="fside" aria-label="Filters">
+        <button type="button" class="fbtn" id="fbtn" aria-expanded="false" aria-controls="fsBody">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg>
+          <span class="fbtn-label">Filters</span><span class="fbtn-count" id="fcount" hidden></span>
+          <svg class="fbtn-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="fs-wrapall"><div class="fs-inner" id="fsBody" data-lenis-prevent></div></div>
+      </aside>
+      <div class="fchips" id="fchips"></div>
+      <div class="gal-results"><div class="tiles" id="grid"></div></div>
+    </div>
+    <div class="fscrim" id="fscrim" hidden></div>
+  </main>
+
+  <footer class="site-foot">
+    <a href="index.html" class="logo" aria-label="Gardus home">GARDUS</a>
+    <nav class="f-links" aria-label="Footer">
+      <a href="gallery.html">Collection</a>
+      <a href="compare.html">Compare</a>
+      <a href="guide.html">Buying guide</a>
+      <a href="index.html#ai">Gardus AI</a>
+    </nav>
+    <span class="f-copy">© 2026</span>
+  </footer>
+  <div class="compare-bar glass" id="compareBar">
+    <span class="cmp-thumbs" id="cmpThumbs"></span>
+    <span id="cmpText"></span>
+    <a href="compare.html" class="pill" id="cmpGo" hidden>Compare now</a>
+    <button type="button" class="pill ghost" id="cmpClear">Clear</button>
+  </div>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <!-- core.js: data + shared UI; phir ai.js aur is page ki script -->
+  <script src="js/core.js" data-then="ai.js gallery.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="referrer" content="same-origin" />
+  <title>Gardus — Compare</title>
+  <meta name="description" content="Put up to three Gardus sneakers side by side and see exactly where they differ." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=IBM+Plex+Mono:wght@500&display=swap" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="bg" aria-hidden="true"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div>
+
+  <header class="nav glass">
+    <a href="index.html" class="logo" aria-label="Gardus home">GARDUS</a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="gallery.html">Gallery</a>
+      <a href="guide.html" class="nav-cmp nav-guide" aria-label="Buying guide" title="Buying guide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5C4 4.7 4.7 4 5.5 4H11v16H5.5C4.7 20 4 19.3 4 18.5z"/><path d="M20 5.5c0-.8-.7-1.5-1.5-1.5H13v16h5.5c.8 0 1.5-.7 1.5-1.5z"/><path d="M6.5 8h2.5M6.5 11h2.5M15 8h2.5M15 11h2.5"/></svg></a>
+      <a href="compare.html" class="nav-cmp" aria-label="Compare"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="7" height="14" rx="2"/><rect x="14" y="5" width="7" height="14" rx="2"/></svg><span class="nav-count" id="navCount" hidden></span></a>
+    </nav>
+  </header>
+
+  <main class="compare" id="compare"></main>
+
+  <footer class="site-foot">
+    <a href="index.html" class="logo" aria-label="Gardus home">GARDUS</a>
+    <nav class="f-links" aria-label="Footer">
+      <a href="gallery.html">Collection</a>
+      <a href="compare.html">Compare</a>
+      <a href="guide.html">Buying guide</a>
+      <a href="index.html#ai">Gardus AI</a>
+    </nav>
+    <span class="f-copy">© 2026</span>
+  </footer>  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <!-- core.js: data + shared UI; phir ai.js aur is page ki script -->
+  <script src="js/core.js" data-then="ai.js compare.js"></script>
+</body>
+</html>
