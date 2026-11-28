@@ -777,20 +777,20 @@
   }
  }, 
   {
-  "id": "summit-pro",
-  "name": "Air Jordan 4 Retro",
+  "id": "nike-air-force",
+  "name": "Nike Air Force 1",
   "type": "Nike",
-  "price": 12999,
-  "image": "Images/shoe4.png",
+  "price": 7499,
+  "image": "Images/shoe10.png",
   "colors": [
    {
     "name": "Black",
     "hex": "#000000",
-    "image": "Images/shoe4.png"
+    "image": "Images/shoe10.png"
    }
   ],
   "gallery": [
-   "Images/shoe4.png"
+   "Images/shoe10.png"
   ],
   "specs": {
    "Weight": "290 g",
