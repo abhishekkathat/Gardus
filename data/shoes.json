@@ -750,6 +750,56 @@
    "Outsole": "Sticky rubber",
    "Best for": "Mountain racing"
   }
+ }, 
+ {
+  "id": "summit-pro",
+  "name": "Air Jordan 4 Retro",
+  "type": "Nike",
+  "price": 12999,
+  "image": "Images/shoe4.png",
+  "colors": [
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "image": "Images/shoe4.png"
+   }
+  ],
+  "gallery": [
+   "Images/shoe4.png"
+  ],
+  "specs": {
+   "Weight": "290 g",
+   "Drop": "4 mm",
+   "Upper": "Matryx-style weave",
+   "Midsole": "Carbon plate + foam",
+   "Outsole": "Sticky rubber",
+   "Best for": "Mountain racing"
+  }
+ }, 
+  {
+  "id": "summit-pro",
+  "name": "Air Jordan 4 Retro",
+  "type": "Nike",
+  "price": 12999,
+  "image": "Images/shoe4.png",
+  "colors": [
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "image": "Images/shoe4.png"
+   }
+  ],
+  "gallery": [
+   "Images/shoe4.png"
+  ],
+  "specs": {
+   "Weight": "290 g",
+   "Drop": "4 mm",
+   "Upper": "Matryx-style weave",
+   "Midsole": "Carbon plate + foam",
+   "Outsole": "Sticky rubber",
+   "Best for": "Mountain racing"
+  }
  },
 
  {
