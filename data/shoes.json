@@ -673,24 +673,24 @@
  },
  {
   "id": "nike-air-force",
-  "name": "Nike Air Jordan 1",
+  "name": "Nike Air Force 1",
   "type": "Nike",
   "price": 7999,
-  "image": "Images/shoe3.png",
+  "image": "Images/shoe11.png",
   "colors": [
    {
     "name": "Moss",
     "hex": "#5d6650",
-    "image": "Images/shoe3.png"
+    "image": "Images/shoe11.png"
    },
    {
     "name": "Slate",
     "hex": "#55575c",
-    "image": "Images/shoe3.png"
+    "image": "Images/shoe11.png"
    }
   ],
   "gallery": [
-   "Images/shoe3.png"
+   "Images/shoe11.png"
   ],
   "specs": {
    "Weight": "345 g",
