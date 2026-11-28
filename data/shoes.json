@@ -679,13 +679,8 @@
   "image": "Images/shoe11.png",
   "colors": [
    {
-    "name": "Moss",
+    "name": "White",
     "hex": "#5d6650",
-    "image": "Images/shoe11.png"
-   },
-   {
-    "name": "Slate",
-    "hex": "#55575c",
     "image": "Images/shoe11.png"
    }
   ],
@@ -702,25 +697,25 @@
   }
  },
  {
-  "id": "air-max",
-  "name": "Air Max",
+  "id": "nike-air-jordan",
+  "name": "Nike Air Jordan 1 Mid",
   "type": "Nike",
-  "price": 10499,
-  "image": "Images/shoe1.png",
+  "price": 11495,
+  "image": "Images/shoe3.png",
   "colors": [
    {
     "name": "Ice",
     "hex": "#e4ecf2",
-    "image": "Images/shoe1.png"
+    "image": "Images/shoe3.png"
    },
    {
     "name": "Onyx",
     "hex": "#111111",
-    "image": "Images/shoe1.png"
+    "image": "Images/shoe3.png"
    }
   ],
   "gallery": [
-   "Images/shoe1.png"
+   "Images/shoe3.png"
   ],
   "specs": {
    "Weight": "360 g",
