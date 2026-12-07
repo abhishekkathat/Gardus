@@ -672,6 +672,36 @@
   }
  },
  {
+  "id": "nike-air-jordan",
+  "name": "Nike Air Jordan 1",
+  "type": "Nike",
+  "price": 10599,
+  "image": "Images/shoe1.png",
+  "colors": [
+   {
+    "name": "Red",
+    "hex": "#FF0000",
+    "image": "Images/shoe1.png"
+   },
+   {
+    "name": "White",
+    "hex": "#FFFFFF",
+    "image": "Images/shoe3.png"
+   }
+  ],
+  "gallery": [
+   "Images/shoe1.png"
+  ],
+  "specs": {
+   "Weight": "345 g",
+   "Drop": "6 mm",
+   "Upper": "Waterproof membrane",
+   "Midsole": "Dual-density foam",
+   "Outsole": "4 mm lugs",
+   "Best for": "Wet trails"
+  }
+ },
+ {
   "id": "nike-air-force",
   "name": "Nike Air Force 1",
   "type": "Nike",
@@ -680,15 +710,20 @@
   "colors": [
    {
     "name": "White",
-    "hex": "#5d6650",
+    "hex": "#FFFFFF",
     "image": "Images/shoe11.png"
+   },
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "image": "Images/shoe10.png"
    }
   ],
   "gallery": [
-   "Images/shoe11.png"
+   "Images/shoe1.png"
   ],
   "specs": {
-   "Weight": "345 g",
+   "Weight": "245 g",
    "Drop": "6 mm",
    "Upper": "Waterproof membrane",
    "Midsole": "Dual-density foam",
@@ -697,134 +732,108 @@
   }
  },
  {
-  "id": "nike-air-jordan",
-  "name": "Nike Air Jordan 1 Mid",
+  "id": "nike-air-jordan4",
+  "name": "Nike Air Jordan 4",
   "type": "Nike",
-  "price": 11495,
-  "image": "Images/shoe3.png",
+  "price": 12999,
+  "image": "Images/shoe4.png",
   "colors": [
    {
-    "name": "Ice",
-    "hex": "#e4ecf2",
-    "image": "Images/shoe3.png"
+    "name": "Black",
+    "hex": "#000000",
+    "image": "Images/shoe4.png"
+   }
+  ],
+  "gallery": [
+   "Images/shoe4.png"
+  ],
+  "specs": {
+   "Weight": "315 g",
+   "Drop": "6 mm",
+   "Upper": "Waterproof membrane",
+   "Midsole": "Dual-density foam",
+   "Outsole": "5 mm lugs",
+   "Best for": "Wet trails"
+  }
+ },
+ {
+  "id": "nike-air-blazer",
+  "name": "Nike Blazers",
+  "type": "Nike",
+  "price": 12599,
+  "image": "Images/shoe9.png",
+  "colors": [
+   {
+    "name": "White",
+    "hex": "#FFFFFF",
+    "image": "Images/shoe9.png"
+   }
+  ],
+  "gallery": [
+   "Images/shoe9.png"
+  ],
+  "specs": {
+   "Weight": "285 g",
+   "Drop": "6 mm",
+   "Upper": "Waterproof membrane",
+   "Midsole": "Dual-density foam",
+   "Outsole": "5 mm lugs",
+   "Best for": "Wet trails"
+  }
+ },
+ {
+  "id": "converse-chuck",
+  "name": "Converse Chuck Taylor All Star Classic High",
+  "type": "Converse",
+  "price": 5720,
+  "image": "Images/shoe16.png",
+  "colors": [
+   {
+    "name": "White",
+    "hex": "#FFFFFF",
+    "image": "Images/shoe16.png"
    },
-   {
-    "name": "Onyx",
-    "hex": "#111111",
-    "image": "Images/shoe3.png"
+    {
+    "name": "Black",
+    "hex": "#000000",
+    "image": "Images/shoe15.png"
    }
   ],
   "gallery": [
-   "Images/shoe3.png"
+   "Images/shoe16.png"
   ],
   "specs": {
-   "Weight": "360 g",
-   "Drop": "10 mm",
-   "Upper": "Mesh + synthetic",
-   "Midsole": "Visible air unit",
-   "Outsole": "Waffle rubber",
-   "Best for": "All-day comfort"
+   "Weight": "345 g",
+   "Drop": "7 mm",
+   "Upper": "Waterproof membrane",
+   "Midsole": "Dual-density foam",
+   "Outsole": "3 mm lugs",
+   "Best for": "Wet trails"
   }
  },
  {
-  "id": "summit-pro",
-  "name": "Air Jordan 4 Retro",
-  "type": "Nike",
-  "price": 12999,
-  "image": "Images/shoe4.png",
+  "id": "converse-chuck70",
+  "name": "Converse Chuck Taylor 70 Vientage High",
+  "type": "Converse",
+  "price": 5920,
+  "image": "Images/shoe18.png",
   "colors": [
-   {
+    {
     "name": "Black",
     "hex": "#000000",
-    "image": "Images/shoe4.png"
+    "image": "Images/shoe18.png"
    }
   ],
   "gallery": [
-   "Images/shoe4.png"
+   "Images/shoe18.png"
   ],
   "specs": {
-   "Weight": "290 g",
-   "Drop": "4 mm",
-   "Upper": "Matryx-style weave",
-   "Midsole": "Carbon plate + foam",
-   "Outsole": "Sticky rubber",
-   "Best for": "Mountain racing"
-  }
- }, 
- {
-  "id": "summit-pro",
-  "name": "Air Jordan 4 Retro",
-  "type": "Nike",
-  "price": 12999,
-  "image": "Images/shoe4.png",
-  "colors": [
-   {
-    "name": "Black",
-    "hex": "#000000",
-    "image": "Images/shoe4.png"
-   }
-  ],
-  "gallery": [
-   "Images/shoe4.png"
-  ],
-  "specs": {
-   "Weight": "290 g",
-   "Drop": "4 mm",
-   "Upper": "Matryx-style weave",
-   "Midsole": "Carbon plate + foam",
-   "Outsole": "Sticky rubber",
-   "Best for": "Mountain racing"
-  }
- }, 
-  {
-  "id": "nike-air-force",
-  "name": "Nike Air Force 1",
-  "type": "Nike",
-  "price": 7995,
-  "image": "Images/shoe10.png",
-  "colors": [
-   {
-    "name": "Black",
-    "hex": "#000000",
-    "image": "Images/shoe10.png"
-   }
-  ],
-  "gallery": [
-   "Images/shoe10.png"
-  ],
-  "specs": {
-   "Weight": "270 g",
-   "Drop": "4 mm",
-   "Upper": "Matryx-style weave",
-   "Midsole": "Carbon plate + foam",
-   "Outsole": "Sticky rubber",
-   "Best for": "Mountain racing"
-  }
- },
-
- {
-  "id": "nike-air-force",
-  "name": "Air Jordan 4 Retro",
-  "type": "Nike",
-  "price": 12999,
-  "image": "Images/shoe8.png",
-  "colors": [
-   {
-    "name": "Black",
-    "hex": "#000000",
-    "image": "Images/shoe8.png"
-   }
-  ],
-  "gallery": [
-   "Images/shoe8.png"
-  ],
-  "specs": {
-   "Weight": "290 g",
-   "Drop": "4 mm",
-   "Upper": "Matryx-style weave",
-   "Midsole": "Carbon plate + foam",
-   "Outsole": "Sticky rubber",
-   "Best for": "Mountain racing"
+   "Weight": "345 g",
+   "Drop": "5 mm",
+   "Upper": "Waterproof membrane",
+   "Midsole": "Dual-density foam",
+   "Outsole": "3 mm lugs",
+   "Best for": "Wet trails"
   }
  }
 ]
